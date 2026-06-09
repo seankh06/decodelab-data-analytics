@@ -19,3 +19,7 @@ __pycache__/
 
 # Excel temp files
 ~$*.xlsx
+
+# Mac hidden system files
+.DS_Store
+__MACOSX
