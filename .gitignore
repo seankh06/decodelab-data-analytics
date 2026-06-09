@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+
+# SQLite database files
+*.sqlite
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output plots/logs
+*.png
+*.jpg
+*.log
+
+# Excel temp files
+~$*.xlsx
